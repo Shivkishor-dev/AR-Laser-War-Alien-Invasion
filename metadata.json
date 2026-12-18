@@ -1,0 +1,6 @@
+{
+  "name": "AR Laser War: Alien Invasion",
+  "description": "Mobile-first first-person Augmented Reality laser shooter game built with Three.js, WebXR, and live camera AR simulation.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}

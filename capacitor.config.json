@@ -1,0 +1,13 @@
+{
+  "appId": "com.arlaserwar.alieninvasion",
+  "appName": "AR Laser War: Alien Invasion",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": true
+  }
+}
